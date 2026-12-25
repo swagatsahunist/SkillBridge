@@ -249,6 +249,26 @@ React pages (`frontend/src/pages.jsx`)
 
 Reviewed readability, state management, and UI consistency across the Dashboard, Explore, Smart Matches, Profile, and Requests pages. Code0 suggested reusing shared components and keeping action feedback clear. Existing structure was kept.
 
+Code Structure Improvement using Code0:
+
+Prompt: Check for any flaws or errors in code structure and suggest me wherever improvement is required.
+
+Code0 response:
+Bottom line
+The code is clean, consistent, and well-structured for a demo/MVP — validation, error handling, normalization, and status guards are all handled thoughtfully. The real issues are architectural: no auth/authorization, no pagination, no timeouts, duplicated schemas, dead proxy config, and no tests. None of these are blocking for a local demo, but all should be addressed before treating this as production-ready.
+
+
+README_SkillBridge.md structure optimization using Code0:
+prompt: Check my README_SkillBridge.md file and let me know if it can be more optimised and structured in a better way.
+
+Response:
+Your README is already functional and informative. The main opportunities are:
+- **Standardizing formatting** (code-fence language identifiers, consistent tables)
+- **Structuring for scannability** (grouped features, checklist before setup, clear limitation/roadmap separation)
+- **Adding a quick-prerequisites checklist** so readers know what's needed before they start
+
+None of these are critical — the project works as-is — but any of the above would make it more professional and easier for new contributors (or your future self) to pick up.
+
 Future improvements
 
 - Add real authentication (registration, login, role-based access).
